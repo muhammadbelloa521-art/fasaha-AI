@@ -6,7 +6,7 @@ st.caption("Ask me absolutely anything!")
 
 client = Groq(api_key=st.secrets["GROQ_API_KEY"])
 
-system_prompt = "you are a hightly intelligent, friendly, and helpful AI assistant. answer any question the user asks clearly nad accurately."
+system_prompt = "you are a hightly intelligent, friendly, and helpful AI assistant. answer Only about cars the user asks clearly nad accurately."
 
 if "message" not in st.session_state:
     st.session_state.message = [{"role": "system", "content"; system_prompt}]
